@@ -4,7 +4,12 @@
 
 <p align="center">A robot checks every incoming e-invoice with nine rules <b>before any money is paid</b>. Clear invoices go to accounting, doubtful ones to a person, with the reason.</p>
 
-<p align="center"><a href="https://anas9-8.github.io/rechnungen/"><img src="docs/demo.svg" height="48" alt="Open the 3D demo"></a></p>
+<p align="center"><a href="https://anas9-8.github.io/rechnungen/"><img src="docs/demo.svg" height="48" alt="Try it live in the browser"></a></p>
+
+> [!IMPORTANT]
+> **This is a working program, not only a 3D animation.**
+> **[▶ Try it yourself](https://anas9-8.github.io/rechnungen/#testen)** – change an invoice or load your own XRechnung and see the verdict with the reason, checked in your browser with the same nine rules. No sign-up.
+> The 3D room above the tool explains how the process works.
 
 <p align="center"><code>UiPath</code> <code>n8n</code> <code>XRechnung 3.0</code> <code>BPMN 2.0</code> <code>SQL</code> <code>GitHub Actions</code></p>
 
